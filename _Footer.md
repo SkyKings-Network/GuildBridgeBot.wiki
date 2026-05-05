@@ -1,0 +1,1 @@
+If you need help troubleshooting, please open an ticket in our Discord server: https://discord.gg/skykings.
