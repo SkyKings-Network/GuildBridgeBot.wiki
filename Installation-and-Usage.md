@@ -56,7 +56,7 @@ Each bot will need its own service definition.
 
 # Configuration
 
-The bot can be configured using environment variables. For all options, see [`config.md`](./config.md).
+The bot can be configured using environment variables. For all options, see the [[configuration page|configuration]].
 
 # Updating the Bot
 To update the bot to the latest version, run the following commands:
