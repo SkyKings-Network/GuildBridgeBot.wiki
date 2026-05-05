@@ -1,6 +1,4 @@
-## Installation and Usage
-
-### Initial Setup
+# Initial Setup
 
 Follow these instructions to start a new bridge bot instance:
 
@@ -27,7 +25,7 @@ To do this, check the logs of the bot container to get the link to log in:
 docker compose logs -n 50
 ```
 
-### Running multiple bridge bots
+# Running multiple bridge bots
 To run multiple bridge bots, you will need to add on to your docker compose file.
 Each bot will need its own service definition.
 
@@ -56,11 +54,11 @@ Each bot will need its own service definition.
     docker compose -f compose.yml up -d
     ```
 
-### Configuration
+# Configuration
 
 The bot can be configured using environment variables. For all options, see [`config.md`](./config.md).
 
-### Updating the Bot
+# Updating the Bot
 To update the bot to the latest version, run the following commands:
 ```bash
 docker compose -f compose.yml pull
