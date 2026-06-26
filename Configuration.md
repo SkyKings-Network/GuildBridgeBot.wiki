@@ -57,7 +57,7 @@ Optional and not useful unless you know what you're doing.
 | `BRIDGE_MUTE_SYNC_SKYKINGS_API_KEY` | str  | SkyKings API key.                  |         |
 
 ### `.game_commands`
-Uses [`BRIDGE_DISCORD_PREFIX`](#:~:text=BRIDGE_DISCORD_PREFIX) as the prefix for commands.
+Uses [`BRIDGE_DISCORD_PREFIX`](./#:~:text=BRIDGE_DISCORD_PREFIX) as the prefix for commands.
 | Key                             | Type      | Description                                                                                                      | Default |
 |---------------------------------|-----------|------------------------------------------------------------------------------------------------------------------|---------|
 | `BRIDGE_GAME_COMMANDS_HYPIXEL_API_KEY` | str       | Hypixel API key.                                                                                                 |         |
