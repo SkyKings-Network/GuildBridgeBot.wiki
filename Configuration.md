@@ -48,19 +48,33 @@ Optional and not useful unless you know what you're doing.
 | `BRIDGE_REDIS_RECEIVECHANNEL` | str  | Pub/sub channel to receive messages on.           |         |
 | `BRIDGE_REDIS_SENDCHANNEL`    | str  | Pub/sub channel to send messages on.              |         |
 
+## SkyKings
+| Key                          | Type | Description                        | Default |
+|------------------------------|------|------------------------------------|---------|
+| `BRIDGE_SKYKINGS_API_KEY`    | str  | Your SkyKings API key. Required for some extensions. |         |
+| `BRIDGE_SKYKINGS_API_URL`    | str  | The SkyKings API url. Should not be changed. | `https://api.skykings.net` |
+
+## Hypixel API
+| Key                          | Type | Description                        | Default |
+|------------------------------|------|------------------------------------|---------|
+| `BRIDGE_HYPIXEL_API_KEY`    | str  | Your Hypixel API key. Required for some extensions. |         |
+| `BRIDGE_HYPIXEL_API_URL`    | str  | The Hypixel API url. Should not be changed. | `https://api.hypixel.net/v2` |
+
+
 ## Extensions
 ### `.mute_sync`
 | Key                          | Type | Description                        | Default |
 |------------------------------|------|------------------------------------|---------|
 | `BRIDGE_MUTE_SYNC_MUTE_ROLE`        | int  | The role to apply for guild mutes. |         |
-| `BRIDGE_MUTE_SYNC_HYPIXEL_API_KEY`  | str  | Hypixel API key.                   |         |
-| `BRIDGE_MUTE_SYNC_SKYKINGS_API_KEY` | str  | SkyKings API key.                  |         |
+
+Also requires that `BRIDGE_HYPIXEL_API_KEY` and `BRIDGE_SKYKINGS_API_KEY` are set.
 
 ### `.game_commands`
 Uses [`BRIDGE_DISCORD_PREFIX`](<#:~:text=BRIDGE_DISCORD_PREFIX>) as the prefix for commands.
 | Key                             | Type      | Description                                                                                                      | Default |
 |---------------------------------|-----------|------------------------------------------------------------------------------------------------------------------|---------|
-| `BRIDGE_GAME_COMMANDS_HYPIXEL_API_KEY` | str       | Hypixel API key.                                                                                                 |         |
 | `BRIDGE_GAME_COMMANDS_ENABLED_COMMANDS`              | list[str] | Commands to enable. Defaults to all if left empty.                                                               |         |
 | `BRIDGE_GAME_COMMANDS_USE_ANTISPAM`                  | bool      | Adds a random string of characters to the end of each message to try and evade spam filters. Usually not needed. | `false` |
 | `BRIDGE_GAME_COMMANDS_COMMAND_COOLDOWN`              | float     | Cooldown between commands, in seconds.                                                                           | `5.0`   |
+
+Also requires that `BRIDGE_HYPIXEL_API_KEY` is set. `BRIDGE_SKYKINGS_API_KEY` is required for some commands.
